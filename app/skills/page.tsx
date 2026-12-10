@@ -28,7 +28,7 @@ const CATEGORY_ORDER: SkillCategory[] = [
 ];
 
 const CATEGORY_LABELS: Partial<Record<SkillCategory, string>> = {
-  言語: "言語・フレームワーク",
+  言語: "言語",
 };
 
 function groupByCategory(skills: Skill[]) {
