@@ -65,6 +65,18 @@ const socialLinks = [
       />
     ),
   },
+  {
+    name: "LAPRAS",
+    href: "https://lapras.com/public/L09MKFZ",
+    icon: (
+      <Image
+        src="/social/lapras-icon.png"
+        width={24}
+        height={24}
+        alt=""
+      />
+    ),
+  },
 ] as const;
 
 export default function Page() {
